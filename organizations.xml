@@ -6159,10 +6159,11 @@
                     <orgName from="1959">UBC Faculty Club</orgName>
                     <placeName corresp="places.xml#UBC"/>
                 </org>
-                <org xml:id="VA"> 
+                <org xml:id="VA">
                     <!--  SL -->
-                <orgName>Video Amazone</orgName></org>
-                
+                    <orgName>Video Amazone</orgName>
+                </org>
+
                 <org xml:id="MTNDP">
                     <!--  SL -->
                     <orgName>Metro Toronto NDP</orgName>
@@ -6303,6 +6304,27 @@
                 <relation name="religion" active="#PLURA" passive="#PRESBYTERIANISM"/>
 
                 <relation name="religion" active="#AOC" passive="EASTERN_ORTHODOXY"/>
+
+                <org xml:id="CAS">
+                    <orgName>Ottawa Children's Aid Society</orgName>
+                    <placeName corresp="places.xml#OTT"/>
+                </org>
+                <org xml:id="ECW">
+                    <orgName>ECW Press</orgName>
+                    <placeName corresp="places.xml#TOR"/>
+                </org>
+                <org xml:id="LCC81">
+                    <orgName from="1981" to="1981">1981 Lesbian Conference Committee</orgName>
+                    <placeName corresp="places.xml#VAN"/>
+                </org>
+                <org xml:id="NYTNS">
+                    <orgName>New York Times News Service</orgName>
+                    <placeName corresp="places.xml#NEW"/>
+                </org>
+                <org xml:id="WECC">
+                    <orgName>West End Community Centre</orgName>
+                    <placeName corresp="places.xml#VAN"/>
+                </org>
 
             </listOrg>
         </body>

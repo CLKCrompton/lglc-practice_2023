@@ -2227,6 +2227,17 @@
                     </p>
                 </event>
 
+                <event xml:id="LPM81">
+                    <!-- Added for 1981_Asher-Practice.xml -->
+                    <label>Lesbian Pride March 1981</label>
+                    <p>
+                        <date when="1981-05-18">May 18, 1981</date>
+                        <placeName corresp="places.xml#VAN">Vancouver</placeName>
+                        <placeName corresp="places.xml#ROBSQ">Robson Square</placeName>
+                        <seg corresp="1981.xml#n81.190"/>
+                    </p>
+                </event>
+
             </listEvent>
         </body>
     </text>

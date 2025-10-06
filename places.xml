@@ -7420,7 +7420,7 @@
                                 <addrLine corresp="#MON"/>
                             </address>
                         </location>
-                    </place>  
+                    </place>
                     <place xml:id="EDC" type="park">
                         <!-- CM No Listed Address http://www.edmonton.ca/programs_services/municipal_cemeteries/edmonton-cemetery.aspx-->
                         <placeName from="1886">Edmonton Cemetary</placeName>
@@ -7442,379 +7442,379 @@
                             </address>
                         </location>
                     </place>
-                        <place xml:id="HOCC" type="park">
-                            <!-- RS http://www.catholic-cemeteries.com/About_Holy_Cross_Catholic_Cemetery_and_Funeral_Home_1214757.html -->
-                            <placeName>Holy Cross Cemetery</placeName>
-                            <location from="1954">
-                                <geo>43.8305 -79.4275</geo>
-                                <address>
-                                    <addrLine>8361 Yonge St</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="HP" type="park">
-                            <!-- https://en.wikipedia.org/wiki/Hanlan%27s_Point_Beach -->
-                            <placeName>Hanlan's Point, Toronto Islands</placeName>
-                            <location from="1862">
-                                <geo>43.3739 -79.2340</geo>
-                                <address>
-                                    <addrLine>M5J 2W2</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                            <note>G</note>
-                        </place>
-                        <place xml:id="MINO" type="park">
-                            <!-- SRS -->
-                            <placeName>Minoru Park</placeName>
-                            <location>
-                                <geo>49.1655 -123.1451</geo>
-                                <address>
-                                    <addrLine>Minoru Gate</addrLine>
-                                    <addrLine corresp="#RICH"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="MJHP" type="park">
-                            <placeName>Major's Hill Park</placeName>
-                            <location>
-                                <geo>45.4277 -75.6984</geo>
-                                <address>
-                                    <addrLine>Mackenzie Ave</addrLine>
-                                    <addrLine corresp="#OTT"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="MPRW" type="park">
-                            <!-- SRS n78.276  park might be a questionable type but its the closest imo-->
-                            <placeName>Mosport Raceway</placeName>
-                            <location>
-                                <geo>44.0552 -78.6786</geo>
-                                <address>
-                                    <addrLine>3233 Concession Rd 10</addrLine>
-                                    <addrLine corresp="#BOWM"/>
-                                </address>
-                            </location>
-                        </place>
+                    <place xml:id="HOCC" type="park">
+                        <!-- RS http://www.catholic-cemeteries.com/About_Holy_Cross_Catholic_Cemetery_and_Funeral_Home_1214757.html -->
+                        <placeName>Holy Cross Cemetery</placeName>
+                        <location from="1954">
+                            <geo>43.8305 -79.4275</geo>
+                            <address>
+                                <addrLine>8361 Yonge St</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="HP" type="park">
+                        <!-- https://en.wikipedia.org/wiki/Hanlan%27s_Point_Beach -->
+                        <placeName>Hanlan's Point, Toronto Islands</placeName>
+                        <location from="1862">
+                            <geo>43.3739 -79.2340</geo>
+                            <address>
+                                <addrLine>M5J 2W2</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                        <note>G</note>
+                    </place>
+                    <place xml:id="MINO" type="park">
+                        <!-- SRS -->
+                        <placeName>Minoru Park</placeName>
+                        <location>
+                            <geo>49.1655 -123.1451</geo>
+                            <address>
+                                <addrLine>Minoru Gate</addrLine>
+                                <addrLine corresp="#RICH"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="MJHP" type="park">
+                        <placeName>Major's Hill Park</placeName>
+                        <location>
+                            <geo>45.4277 -75.6984</geo>
+                            <address>
+                                <addrLine>Mackenzie Ave</addrLine>
+                                <addrLine corresp="#OTT"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="MPRW" type="park">
+                        <!-- SRS n78.276  park might be a questionable type but its the closest imo-->
+                        <placeName>Mosport Raceway</placeName>
+                        <location>
+                            <geo>44.0552 -78.6786</geo>
+                            <address>
+                                <addrLine>3233 Concession Rd 10</addrLine>
+                                <addrLine corresp="#BOWM"/>
+                            </address>
+                        </location>
+                    </place>
 
-                        <place xml:id="MRO" type="park">
-                            <!-- RS 1876  https://en.wikipedia.org/wiki/Mount_Royal-->
-                            <placeName>Mount Royal</placeName>
-                            <location>
-                                <geo>45.4999 -73.5999</geo>
-                                <address>
-                                    <addrLine>1509 Chemin Remembrance</addrLine>
-                                    <addrLine corresp="#MON"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="MTMLP" type="park">
-                            <!-- CM https://en.wikipedia.org/wiki/Mount_Tamalpais  -->
-                            <placeName>Mount Tamalpais</placeName>
-                            <location>
-                                <geo>37.923674, -122.596467</geo>
-                                <address>
-                                    <addrLine>California 94941</addrLine>
-                                    <addrLine corresp="#CA"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="NPS" type="park">
-                            <placeName from="1971">Nathan Philips Square</placeName>
-                            <location from="1965-09-13">
-                                <geo>43.6525 -79.3835</geo>
-                                <address>
-                                    <addrLine>100 Queen St W</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                            <!-- TW: https://en.wikipedia.org/wiki/Nathan_Phillips_Square  -->
-                        </place>
-                        <place xml:id="PLF" type="park">
-                            <!-- TW  https://en.wikipedia.org/wiki/La_Fontaine_Park-->
-                            <placeName>Parc Lafontaine</placeName>
-                            <location from="1874">
-                                <geo>45.5263 -73.5693</geo>
-                                <address>
-                                    <addrLine>1619 Route 138</addrLine>
-                                    <addrLine corresp="#MON"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="PNE" type="park">
-                            <!-- TW http://www.pne.ca-->
-                            <placeName>Pacific National Exhibition</placeName>
-                            <location from="1947">
-                                <geo>49.2815 -123.0398</geo>
-                                <address>
-                                    <addrLine>2901 E Hastings St</addrLine>
-                                    <addrLine corresp="#VAN"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="RWB" type="park">
-                            <!-- SRS http://classicballfields.com/baseball-field.php?city=Moose%20Jaw&name=Ross%20Wells%20Ball%20Park -->
-                            <placeName>Ross Wells Ball Park</placeName>
-                            <location notAfter="1978">
-                                <geo>50.3973 -105.5271</geo>
-                                <address>
-                                    <addrLine>Ross Cres &amp; Caribou St E</addrLine>
-                                    <addrLine corresp="#MJAW"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="QEP" type="park">
-                            <!-- RS http://www.edmonton.ca/activities_parks_recreation/parks_rivervalley/queen-elizabeth-park.aspx -->
-                            <placeName>Queen Elizabeth Park</placeName>
-                            <location from="1909">
-                                <geo>53.5250 -113.5013</geo>
-                                <address>
-                                    <addrLine>10380 Queen Elizabeth Park Rd</addrLine>
-                                    <addrLine corresp="#EDM"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="QP" type="government_building">
-                            <!-- CV http://www.ontla.on.ca/lao/en/coming-to-queens-park/location-and-parking/ -->
-                            <!-- CV please note that Queen's Park "is regularly used as a metonym for the Government of Ontario" -->
-                            <!-- CV google incorrectly geo tags Upper Queen's Park in Straford, but gives the description of Queen's Park in downtown Toronto -->
-                            <placeName>Queen's Park</placeName>
-                            <placeName>Ontario Legislature</placeName>
-                            <placeName>Legislative Assembly of Ontario</placeName>
-                            <location from="1860">
-                                <geo>43.662032 -79.391358</geo>
-                                <address>
-                                    <addrLine>111 Wellesley St W</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                            <!-- TW: https://en.wikipedia.org/wiki/Queen%27s_Park_(Toronto) -->
-                            <note>G</note>
-                        </place>
-                        <place xml:id="RP" type="park">
-                            <!-- RS http://en.wikipedia.org/wiki/Regent_Park -->
-                            <placeName>Regent Park</placeName>
-                            <location notAfter="1945">
-                                <geo>43.6607 -79.3618</geo>
-                                <address>
-                                    <addrLine>620 Dundas St E</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="RPA" type="park">
-                            <!-- RS http://en.wikipedia.org/wiki/Riverdale_Park_%28Toronto%29 -->
-                            <placeName>Riverdale Park</placeName>
-                            <location when="1880">
-                                <geo>43.6697 -79.3559</geo>
-                                <address>
-                                    <addrLine>550 Broadview Ave</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="UNIC" type="park">
-                            <!-- SRS park isn't really the right type but its the closest -->
-                            <placeName>Unicamp</placeName>
-                            <location>
-                                <geo>44.2142 -80.1677</geo>
-                                <address>
-                                    <addrLine>638298 Prince of Wales Rd W</addrLine>
-                                    <addrLine corresp="#MULM"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="VP" type="park">
-                            <!-- JB https://en.wikipedia.org/wiki/Victoria_Park,_London,_Ontario-->
-                            <placeName>Victoria Park</placeName>
-                            <location from="1874">
-                                <geo>42.9886 -81.2488</geo>
-                                <address>
-                                    <addrLine>509 Clarence St</addrLine>
-                                    <addrLine corresp="#LON"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="VSQ" type="park">
-                            <!-- JB https://en.wikipedia.org/wiki/Viger_Square-->
-                            <placeName>Viger Square</placeName>
-                            <location from="1860-09-11">
-                                <geo>45.5125 -73.5542</geo>
-                                <address>
-                                    <addrLine>525 Ave Viger E</addrLine>
-                                    <addrLine corresp="#MON"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="WISL" type="park">
-                            <placeName>Ward's Island, Toronto Islands</placeName>
-                            <location from="1805">
-                                <geo>43.6320 -79.3554</geo>
-                                <address>
-                                    <addrLine>Lakeshore Ave</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                            <!-- TW: no address https://en.wikipedia.org/wiki/Toronto_Islands-->
-                            <note>G</note>
-                        </place>
-                        <place xml:id="COWI" type="prison">
-                            <!-- TW http://www.csc-scc.gc.ca/institutions/001002-2002-eng.shtml -->
-                            <placeName>Cowansville Institution</placeName>
-                            <location from="1959">
-                                <address>
-                                    <addrLine>400 Chemin Fordyce</addrLine>
-                                    <addrLine corresp="#COW"/>
-                                </address>
-                                <geo>48.2222 -72.7991</geo>
-                            </location>
-                        </place>
-                        <place xml:id="GCC" type="prison">
-                            <!-- TW https://www.google.ca/maps/place/Guelph+Correctional+Centre
+                    <place xml:id="MRO" type="park">
+                        <!-- RS 1876  https://en.wikipedia.org/wiki/Mount_Royal-->
+                        <placeName>Mount Royal</placeName>
+                        <location>
+                            <geo>45.4999 -73.5999</geo>
+                            <address>
+                                <addrLine>1509 Chemin Remembrance</addrLine>
+                                <addrLine corresp="#MON"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="MTMLP" type="park">
+                        <!-- CM https://en.wikipedia.org/wiki/Mount_Tamalpais  -->
+                        <placeName>Mount Tamalpais</placeName>
+                        <location>
+                            <geo>37.923674, -122.596467</geo>
+                            <address>
+                                <addrLine>California 94941</addrLine>
+                                <addrLine corresp="#CA"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="NPS" type="park">
+                        <placeName from="1971">Nathan Philips Square</placeName>
+                        <location from="1965-09-13">
+                            <geo>43.6525 -79.3835</geo>
+                            <address>
+                                <addrLine>100 Queen St W</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                        <!-- TW: https://en.wikipedia.org/wiki/Nathan_Phillips_Square  -->
+                    </place>
+                    <place xml:id="PLF" type="park">
+                        <!-- TW  https://en.wikipedia.org/wiki/La_Fontaine_Park-->
+                        <placeName>Parc Lafontaine</placeName>
+                        <location from="1874">
+                            <geo>45.5263 -73.5693</geo>
+                            <address>
+                                <addrLine>1619 Route 138</addrLine>
+                                <addrLine corresp="#MON"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="PNE" type="park">
+                        <!-- TW http://www.pne.ca-->
+                        <placeName>Pacific National Exhibition</placeName>
+                        <location from="1947">
+                            <geo>49.2815 -123.0398</geo>
+                            <address>
+                                <addrLine>2901 E Hastings St</addrLine>
+                                <addrLine corresp="#VAN"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="RWB" type="park">
+                        <!-- SRS http://classicballfields.com/baseball-field.php?city=Moose%20Jaw&name=Ross%20Wells%20Ball%20Park -->
+                        <placeName>Ross Wells Ball Park</placeName>
+                        <location notAfter="1978">
+                            <geo>50.3973 -105.5271</geo>
+                            <address>
+                                <addrLine>Ross Cres &amp; Caribou St E</addrLine>
+                                <addrLine corresp="#MJAW"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="QEP" type="park">
+                        <!-- RS http://www.edmonton.ca/activities_parks_recreation/parks_rivervalley/queen-elizabeth-park.aspx -->
+                        <placeName>Queen Elizabeth Park</placeName>
+                        <location from="1909">
+                            <geo>53.5250 -113.5013</geo>
+                            <address>
+                                <addrLine>10380 Queen Elizabeth Park Rd</addrLine>
+                                <addrLine corresp="#EDM"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="QP" type="government_building">
+                        <!-- CV http://www.ontla.on.ca/lao/en/coming-to-queens-park/location-and-parking/ -->
+                        <!-- CV please note that Queen's Park "is regularly used as a metonym for the Government of Ontario" -->
+                        <!-- CV google incorrectly geo tags Upper Queen's Park in Straford, but gives the description of Queen's Park in downtown Toronto -->
+                        <placeName>Queen's Park</placeName>
+                        <placeName>Ontario Legislature</placeName>
+                        <placeName>Legislative Assembly of Ontario</placeName>
+                        <location from="1860">
+                            <geo>43.662032 -79.391358</geo>
+                            <address>
+                                <addrLine>111 Wellesley St W</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                        <!-- TW: https://en.wikipedia.org/wiki/Queen%27s_Park_(Toronto) -->
+                        <note>G</note>
+                    </place>
+                    <place xml:id="RP" type="park">
+                        <!-- RS http://en.wikipedia.org/wiki/Regent_Park -->
+                        <placeName>Regent Park</placeName>
+                        <location notAfter="1945">
+                            <geo>43.6607 -79.3618</geo>
+                            <address>
+                                <addrLine>620 Dundas St E</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="RPA" type="park">
+                        <!-- RS http://en.wikipedia.org/wiki/Riverdale_Park_%28Toronto%29 -->
+                        <placeName>Riverdale Park</placeName>
+                        <location when="1880">
+                            <geo>43.6697 -79.3559</geo>
+                            <address>
+                                <addrLine>550 Broadview Ave</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="UNIC" type="park">
+                        <!-- SRS park isn't really the right type but its the closest -->
+                        <placeName>Unicamp</placeName>
+                        <location>
+                            <geo>44.2142 -80.1677</geo>
+                            <address>
+                                <addrLine>638298 Prince of Wales Rd W</addrLine>
+                                <addrLine corresp="#MULM"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="VP" type="park">
+                        <!-- JB https://en.wikipedia.org/wiki/Victoria_Park,_London,_Ontario-->
+                        <placeName>Victoria Park</placeName>
+                        <location from="1874">
+                            <geo>42.9886 -81.2488</geo>
+                            <address>
+                                <addrLine>509 Clarence St</addrLine>
+                                <addrLine corresp="#LON"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="VSQ" type="park">
+                        <!-- JB https://en.wikipedia.org/wiki/Viger_Square-->
+                        <placeName>Viger Square</placeName>
+                        <location from="1860-09-11">
+                            <geo>45.5125 -73.5542</geo>
+                            <address>
+                                <addrLine>525 Ave Viger E</addrLine>
+                                <addrLine corresp="#MON"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="WISL" type="park">
+                        <placeName>Ward's Island, Toronto Islands</placeName>
+                        <location from="1805">
+                            <geo>43.6320 -79.3554</geo>
+                            <address>
+                                <addrLine>Lakeshore Ave</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                        <!-- TW: no address https://en.wikipedia.org/wiki/Toronto_Islands-->
+                        <note>G</note>
+                    </place>
+                    <place xml:id="COWI" type="prison">
+                        <!-- TW http://www.csc-scc.gc.ca/institutions/001002-2002-eng.shtml -->
+                        <placeName>Cowansville Institution</placeName>
+                        <location from="1959">
+                            <address>
+                                <addrLine>400 Chemin Fordyce</addrLine>
+                                <addrLine corresp="#COW"/>
+                            </address>
+                            <geo>48.2222 -72.7991</geo>
+                        </location>
+                    </place>
+                    <place xml:id="GCC" type="prison">
+                        <!-- TW https://www.google.ca/maps/place/Guelph+Correctional+Centre
                         https://en.wikipedia.org/wiki/Mimico_Correctional_Centre-->
-                            <placeName>Guelph Correctional Centre</placeName>
-                            <location from="1887" to="2011">
-                                <geo>43.5559 -80.2058</geo>
-                                <address>
-                                    <addrLine>895-905 York Rd</addrLine>
-                                    <addrLine corresp="#GUE"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="NWP" type="prison">
-                            <!-- TW geo points to the cemetery, one of the only extant parts of this institution -->
-                            <placeName>New Westminster Penitentiary</placeName>
-                            <location from="1878" to="1980">
-                                <geo>49.2168 -122.8990</geo>
-                                <address>
-                                    <addrLine>271 Memorial Dr</addrLine>
-                                    <addrLine corresp="#NWM"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="SFP" type="prison">
-                            <!-- SRS https://en.wikipedia.org/wiki/Saskatchewan_Federal_Penitentiary -->
-                            <placeName>Saskatchewan Federal Penitentary</placeName>
-                            <location>
-                                <geo>53.1854 -105.7559</geo>
-                                <address>
-                                    <addrLine>3021 1 Ave W</addrLine>
-                                    <addrLine corresp="#PRA"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="PCJ" type="prison">
-                            <!-- JB http://www.chextv.com/2015/06/04/29778/ -->
-                            <placeName>Peterborough County Jail</placeName>
-                            <location>
-                                <geo>44.3079 -78.3166</geo>
-                                <address>
-                                    <addrLine>470 Spurnway Pl</addrLine>
-                                    <addrLine corresp="#PET"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="SVDP" type="prison">
-                            <!-- TW http://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=12742-->
-                            <placeName>St. Vincent de Paul penitentiary</placeName>
-                            <location from="1873">
-                                <geo>45.6285 -73.6437</geo>
-                                <address>
-                                    <addrLine>160 Saint-François</addrLine>
-                                    <addrLine corresp="#MON"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="WHI" type="prison">
-                            <!-- TW http://www.csc-scc.gc.ca/institutions/001002-5009-eng.shtml-->
-                            <placeName>William Head Instutuion</placeName>
-                            <location from="1959">
-                                <geo>48.3397 -123.5432</geo>
-                                <address>
-                                    <addrLine>6000 William Head Rd</addrLine>
-                                    <addrLine corresp="#VIC"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="WWI" type="prison">
-                            <!-- RS http://www.csc-scc.gc.ca/institutions/001002-3012-eng.shtml-->
-                            <placeName>Warkworth Institution</placeName>
-                            <location from="1967-09">
-                                <geo>44.21264 77.80707</geo>
-                                <address>
-                                    <addrLine>15710 Northumberland County Rd</addrLine>
-                                    <addrLine corresp="#CF"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="BHON" type="residence">
-                            <!-- TW n74.192 -->
-                            <placeName>Beland Honderich's house</placeName>
-                            <location notAfter="1974-10-21">
-                                <geo>43.7486 -79.3784</geo>
-                                <address>
-                                    <addrLine>6 Bluejay Place</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="CHB" type="residence">
-                            <!-- SRS http://www.turningpoint.ca/about.html -->
-                            <placeName>Clifton House for Boys</placeName>
-                            <location notBefore="1867">
-                                <geo>43.6730 -79.3579</geo>
-                                <address>
-                                    <addrLine>2 Montcrest Blvd</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="GOH" type="residence">
-                            <!-- TW n71.73-->
-                            <placeName>Black and Bélanger's home Gays of Ottawa</placeName>
-                            <location notAfter="1971-09-14">
-                                <geo>45.4167 -75.6931</geo>
-                                <address>
-                                    <addrLine>270 Somerset St</addrLine>
-                                    <addrLine corresp="#OTT"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="JMOL" type="residence">
-                            <!-- TW n70.36-->
-                            <placeName>Jearld Moldenhauer's Home</placeName>
-                            <location notAfter="1970-12">
-                                <geo>43.6723 -79.4085</geo>
-                                <address>
-                                    <addrLine>Apt 8 65 Kendal Ave</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="LMCK" type="residence">
-                            <!-- TW n71.20 -->
-                            <placeName>Lois McKenzie's Apartment</placeName>
-                            <location when="1971-02-10">
-                                <geo>43.4001 -79.2420</geo>
-                                <address>
-                                    <addrLine>11 Walmer Rd</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                            <note>G</note>
-                        </place>
-                        <place xml:id="RHART" type="residence">
-                            <!-- TW  n64.24-->
-                            <placeName>Robert Hart's House</placeName>
-                            <location notAfter="1964-06-27">
-                                <geo>43.2427 -79.8671</geo>
-                                <address>
-                                    <addrLine>63 Highcliffe Ave</addrLine>
-                                    <addrLine corresp="#HAM"/>
-                                </address>
-                            </location>
-                        </place>
+                        <placeName>Guelph Correctional Centre</placeName>
+                        <location from="1887" to="2011">
+                            <geo>43.5559 -80.2058</geo>
+                            <address>
+                                <addrLine>895-905 York Rd</addrLine>
+                                <addrLine corresp="#GUE"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="NWP" type="prison">
+                        <!-- TW geo points to the cemetery, one of the only extant parts of this institution -->
+                        <placeName>New Westminster Penitentiary</placeName>
+                        <location from="1878" to="1980">
+                            <geo>49.2168 -122.8990</geo>
+                            <address>
+                                <addrLine>271 Memorial Dr</addrLine>
+                                <addrLine corresp="#NWM"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="SFP" type="prison">
+                        <!-- SRS https://en.wikipedia.org/wiki/Saskatchewan_Federal_Penitentiary -->
+                        <placeName>Saskatchewan Federal Penitentary</placeName>
+                        <location>
+                            <geo>53.1854 -105.7559</geo>
+                            <address>
+                                <addrLine>3021 1 Ave W</addrLine>
+                                <addrLine corresp="#PRA"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="PCJ" type="prison">
+                        <!-- JB http://www.chextv.com/2015/06/04/29778/ -->
+                        <placeName>Peterborough County Jail</placeName>
+                        <location>
+                            <geo>44.3079 -78.3166</geo>
+                            <address>
+                                <addrLine>470 Spurnway Pl</addrLine>
+                                <addrLine corresp="#PET"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="SVDP" type="prison">
+                        <!-- TW http://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=12742-->
+                        <placeName>St. Vincent de Paul penitentiary</placeName>
+                        <location from="1873">
+                            <geo>45.6285 -73.6437</geo>
+                            <address>
+                                <addrLine>160 Saint-François</addrLine>
+                                <addrLine corresp="#MON"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="WHI" type="prison">
+                        <!-- TW http://www.csc-scc.gc.ca/institutions/001002-5009-eng.shtml-->
+                        <placeName>William Head Instutuion</placeName>
+                        <location from="1959">
+                            <geo>48.3397 -123.5432</geo>
+                            <address>
+                                <addrLine>6000 William Head Rd</addrLine>
+                                <addrLine corresp="#VIC"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="WWI" type="prison">
+                        <!-- RS http://www.csc-scc.gc.ca/institutions/001002-3012-eng.shtml-->
+                        <placeName>Warkworth Institution</placeName>
+                        <location from="1967-09">
+                            <geo>44.21264 77.80707</geo>
+                            <address>
+                                <addrLine>15710 Northumberland County Rd</addrLine>
+                                <addrLine corresp="#CF"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="BHON" type="residence">
+                        <!-- TW n74.192 -->
+                        <placeName>Beland Honderich's house</placeName>
+                        <location notAfter="1974-10-21">
+                            <geo>43.7486 -79.3784</geo>
+                            <address>
+                                <addrLine>6 Bluejay Place</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="CHB" type="residence">
+                        <!-- SRS http://www.turningpoint.ca/about.html -->
+                        <placeName>Clifton House for Boys</placeName>
+                        <location notBefore="1867">
+                            <geo>43.6730 -79.3579</geo>
+                            <address>
+                                <addrLine>2 Montcrest Blvd</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="GOH" type="residence">
+                        <!-- TW n71.73-->
+                        <placeName>Black and Bélanger's home Gays of Ottawa</placeName>
+                        <location notAfter="1971-09-14">
+                            <geo>45.4167 -75.6931</geo>
+                            <address>
+                                <addrLine>270 Somerset St</addrLine>
+                                <addrLine corresp="#OTT"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="JMOL" type="residence">
+                        <!-- TW n70.36-->
+                        <placeName>Jearld Moldenhauer's Home</placeName>
+                        <location notAfter="1970-12">
+                            <geo>43.6723 -79.4085</geo>
+                            <address>
+                                <addrLine>Apt 8 65 Kendal Ave</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="LMCK" type="residence">
+                        <!-- TW n71.20 -->
+                        <placeName>Lois McKenzie's Apartment</placeName>
+                        <location when="1971-02-10">
+                            <geo>43.4001 -79.2420</geo>
+                            <address>
+                                <addrLine>11 Walmer Rd</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                        <note>G</note>
+                    </place>
+                    <place xml:id="RHART" type="residence">
+                        <!-- TW  n64.24-->
+                        <placeName>Robert Hart's House</placeName>
+                        <location notAfter="1964-06-27">
+                            <geo>43.2427 -79.8671</geo>
+                            <address>
+                                <addrLine>63 Highcliffe Ave</addrLine>
+                                <addrLine corresp="#HAM"/>
+                            </address>
+                        </location>
+                    </place>
                     <place xml:id="CQPOR" type="restaurant">
                         <!-- CM http://www.captainsquarters.ca/index.php?option=com_content&view=article&id=47&Itemid=53-->
                         <placeName>Captain’s Quarters/Pier One Restaurant</placeName>
@@ -7826,72 +7826,72 @@
                             </address>
                         </location>
                     </place>
-                        <place xml:id="CLB" type="restaurant">
-                            <!-- TW cannot find an address, possibly http://www.nguso.com/Canada/1132/313426505/Cafe-Labarge-N.html-->
-                            <placeName>Cafe LaBarge</placeName>
-                            <location when="1974-05">
-                                <geo>43.6722 -79.3304</geo>
-                                <address>
-                                    <addrLine>20 Bloomfield Ave</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="KATR" type="restaurant">
-                            <placeName>Katrina's</placeName>
-                            <!-- SRS n78.317 http://www.rbebout.com/bar/1980.htm-->
-                            <location from="1980">
-                                <geo>43.6659 -79.3852</geo>
-                                <address>
-                                    <addrLine>5 St. Joseph St</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="MDEL" type="restaurant">
-                            <!-- TW n74.105-->
-                            <placeName>Manny's Delicatessen</placeName>
-                            <location notAfter="1974-05-31">
-                                <geo>43.6630 -79.3838</geo>
-                                <address>
-                                    <addrLine>494 Yonge St</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="NEIG" type="restaurant">
-                            <!-- SRS n78.250 -->
-                            <placeName>Neighbours</placeName>
-                            <location from="1978-07">
-                                <geo>43.6659 -79.3811</geo>
-                                <address>
-                                    <addrLine>562 Church St</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="TOC" type="restaurant">
-                            <!-- MS: Many things were located at this address, we must update this listing. -->
-                            <placeName>Three of Cups</placeName>
-                            <location when="1975-12-26">
-                                <geo>43.6629 -79.3771</geo>
-                                <address>
-                                    <addrLine>342 Jarvis St</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="CNS" type="school">
-                            <!-- SRS http://www.imtl.org/montreal/building/Cardinal-Newman-High-school.php -->
-                            <placeName>Cardinal Newman High School</placeName>
-                            <location from="1910">
-                                <geo>45.5300 -73.5832</geo>
-                                <address>
-                                    <addrLine>4835 Ave Christophe-Colomb</addrLine>
-                                    <addrLine corresp="#MON"/>
-                                </address>
-                            </location>
-                        </place>
+                    <place xml:id="CLB" type="restaurant">
+                        <!-- TW cannot find an address, possibly http://www.nguso.com/Canada/1132/313426505/Cafe-Labarge-N.html-->
+                        <placeName>Cafe LaBarge</placeName>
+                        <location when="1974-05">
+                            <geo>43.6722 -79.3304</geo>
+                            <address>
+                                <addrLine>20 Bloomfield Ave</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="KATR" type="restaurant">
+                        <placeName>Katrina's</placeName>
+                        <!-- SRS n78.317 http://www.rbebout.com/bar/1980.htm-->
+                        <location from="1980">
+                            <geo>43.6659 -79.3852</geo>
+                            <address>
+                                <addrLine>5 St. Joseph St</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="MDEL" type="restaurant">
+                        <!-- TW n74.105-->
+                        <placeName>Manny's Delicatessen</placeName>
+                        <location notAfter="1974-05-31">
+                            <geo>43.6630 -79.3838</geo>
+                            <address>
+                                <addrLine>494 Yonge St</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="NEIG" type="restaurant">
+                        <!-- SRS n78.250 -->
+                        <placeName>Neighbours</placeName>
+                        <location from="1978-07">
+                            <geo>43.6659 -79.3811</geo>
+                            <address>
+                                <addrLine>562 Church St</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="TOC" type="restaurant">
+                        <!-- MS: Many things were located at this address, we must update this listing. -->
+                        <placeName>Three of Cups</placeName>
+                        <location when="1975-12-26">
+                            <geo>43.6629 -79.3771</geo>
+                            <address>
+                                <addrLine>342 Jarvis St</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="CNS" type="school">
+                        <!-- SRS http://www.imtl.org/montreal/building/Cardinal-Newman-High-school.php -->
+                        <placeName>Cardinal Newman High School</placeName>
+                        <location from="1910">
+                            <geo>45.5300 -73.5832</geo>
+                            <address>
+                                <addrLine>4835 Ave Christophe-Colomb</addrLine>
+                                <addrLine corresp="#MON"/>
+                            </address>
+                        </location>
+                    </place>
                     <place xml:id="BBHS" type="school">
                         <!-- CM https://en.wikipedia.org/wiki/Baron_Byng_High_School-->
                         <placeName>Baron Byng High School</placeName>
@@ -7903,297 +7903,297 @@
                             </address>
                         </location>
                     </place>
-                        <place xml:id="GVSPS" type="school">
-                            <!-- SRS http://schoolweb.tdsb.on.ca/glenview/SchoolInfo/AboutOurSchool.aspx -->
-                            <placeName>Glenview Senior Public School</placeName>
-                            <location from="1966">
-                                <geo>43.7199 -79.4096</geo>
-                                <address>
-                                    <addrLine>401 Roswell Ave</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="MMR" type="school">
-                            <!-- TW https://en.wikipedia.org/wiki/M._M._Robinson_High_School-->
-                            <placeName>M.M. Robinson High School</placeName>
-                            <location from="1963">
-                                <geo>43.3642 -79.8227</geo>
-                                <address>
-                                    <addrLine>2425 Upper Middle Rd</addrLine>
-                                    <addrLine corresp="#BURL"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="PCA" type="school">
-                            <!-- SRS https://en.wikipedia.org/wiki/Peoples_Christian_Academy -->
-                            <placeName>People's Christian Academy</placeName>
-                            <location from="1971">
-                                <geo>43.8607 -79.3646</geo>
-                                <address>
-                                    <addrLine>245 Renfrew Dr</addrLine>
-                                    <addrLine corresp="#MAR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="PCKC" type="school">
-                            <!-- SRS https://schools.prairiesouth.ca/peacock/about-us/-->
-                            <placeName>Peacock Collegiate</placeName>
-                            <location from="1931">
-                                <geo>50.3973 -105.5296</geo>
-                                <address>
-                                    <addrLine>145 Ross St E</addrLine>
-                                    <addrLine corresp="#MJAW"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="TUPHS" type="school">
-                            <!-- SRS https://en.wikipedia.org/wiki/Sir_Charles_Tupper_Secondary_School -->
-                            <placeName>Sir Charles Tupper Secondary School</placeName>
-                            <location from="1959">
-                                <geo>49.2496 -123.0947</geo>
-                                <address>
-                                    <addrLine>419 East 24 Ave</addrLine>
-                                    <addrLine corresp="#VAN"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="DP" type="store">
-                            <!-- TW http://www.derksenprinters.com/contactus.shtml -->
-                            <placeName>Derksen Printers</placeName>
-                            <location when="1974-07-02">
-                                <geo>49.5245 -96.6814</geo>
-                                <address>
-                                    <addrLine>377 Main St</addrLine>
-                                    <addrLine corresp="#STE"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="HBCO" type="store">
-                            <!-- TW current location may not be the same http://www.hbc.com/storelocator/storedetails.asp?storeid=487-->
-                            <placeName>Hudson's Bay Storefront</placeName>
-                            <location from="1972">
-                                <geo>45.4260 -75.6926</geo>
-                                <address>
-                                    <addrLine>73 Rideau St</addrLine>
-                                    <addrLine corresp="#OTT"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="JP" type="store">
-                            <!-- TW n72.106-->
-                            <placeName>Jiffy Print</placeName>
-                            <location when="1972-12-01">
-                                <geo>49.2761 -123.1238</geo>
-                                <address>
-                                    <addrLine>1179 Richards St</addrLine>
-                                    <addrLine corresp="#VAN"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="MVS" type="store">
-                            <!-- SRS -->
-                            <placeName>Master Variety Store</placeName>
-                            <location notAfter="1978-06-01">
-                                <geo>42.9937 -81.2397</geo>
-                                <address>
-                                    <addrLine>478 Central Ave</addrLine>
-                                    <addrLine corresp="#LON"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="PRI" type="store">
-                            <!-- TW also labelled as "store" was an erotic boutique Don appears to be wrong about the time and location of this place. Wiki has it opening in 1974 at 1111 De Maisonneuve Boulevard http://en.wikipedia.org/wiki/Priape-->
-                            <placeName>Priape</placeName>
-                            <location from="1975" to="2013">
-                                <geo>45.5220 -73.5529</geo>
-                                <address>
-                                    <addrLine>1661 Rue Sainte-Catherine E</addrLine>
-                                    <addrLine corresp="#MON"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="ROFH" type="store">
-                            <!-- RS n77.215  http://www.yellowpages.ca/bus/Ontario/Toronto/Ryan-Odette-Funeral-Home/1374906.html -->
-                            <placeName>Ryan and Odette Funeral Home</placeName>
-                            <location notAfter="1977-08-03">
-                                <geo>43.6497 -79.4320</geo>
-                                <address>
-                                    <addrLine>1498 Dundas St W</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="SCQ" type="store">
-                            <!-- SRS n78.97 https://en.wikipedia.org/wiki/Scotia_Square-->
-                            <placeName>Scotia Square</placeName>
-                            <location from="1967">
-                                <geo>44.6496 -63.5760</geo>
-                                <address>
-                                    <addrLine>5201 Duke St</addrLine>
-                                    <addrLine corresp="#HAL"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="SMM" type="store">
-                            <!-- RS n76.163-->
-                            <placeName>Steinberg’s Miracle Mart</placeName>
-                            <location notAfter="1976-09-29">
-                                <geo>45.3509 -75.7335</geo>
-                                <address>
-                                    <addrLine>Merivale Rd and Meadowlands Dr</addrLine>
-                                    <addrLine corresp="#NPN"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="STLM" type="store">
-                            <!-- SRS n78.49 https://en.wikipedia.org/wiki/St._Lawrence_Market-->
-                            <placeName from="1803">St. Lawrence Market</placeName>
-                            <location notAfter="1850">
-                                <geo>43.6487 -79.3715</geo>
-                                <address>
-                                    <addrLine>137 Lower Jarvis St</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
+                    <place xml:id="GVSPS" type="school">
+                        <!-- SRS http://schoolweb.tdsb.on.ca/glenview/SchoolInfo/AboutOurSchool.aspx -->
+                        <placeName>Glenview Senior Public School</placeName>
+                        <location from="1966">
+                            <geo>43.7199 -79.4096</geo>
+                            <address>
+                                <addrLine>401 Roswell Ave</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="MMR" type="school">
+                        <!-- TW https://en.wikipedia.org/wiki/M._M._Robinson_High_School-->
+                        <placeName>M.M. Robinson High School</placeName>
+                        <location from="1963">
+                            <geo>43.3642 -79.8227</geo>
+                            <address>
+                                <addrLine>2425 Upper Middle Rd</addrLine>
+                                <addrLine corresp="#BURL"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="PCA" type="school">
+                        <!-- SRS https://en.wikipedia.org/wiki/Peoples_Christian_Academy -->
+                        <placeName>People's Christian Academy</placeName>
+                        <location from="1971">
+                            <geo>43.8607 -79.3646</geo>
+                            <address>
+                                <addrLine>245 Renfrew Dr</addrLine>
+                                <addrLine corresp="#MAR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="PCKC" type="school">
+                        <!-- SRS https://schools.prairiesouth.ca/peacock/about-us/-->
+                        <placeName>Peacock Collegiate</placeName>
+                        <location from="1931">
+                            <geo>50.3973 -105.5296</geo>
+                            <address>
+                                <addrLine>145 Ross St E</addrLine>
+                                <addrLine corresp="#MJAW"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="TUPHS" type="school">
+                        <!-- SRS https://en.wikipedia.org/wiki/Sir_Charles_Tupper_Secondary_School -->
+                        <placeName>Sir Charles Tupper Secondary School</placeName>
+                        <location from="1959">
+                            <geo>49.2496 -123.0947</geo>
+                            <address>
+                                <addrLine>419 East 24 Ave</addrLine>
+                                <addrLine corresp="#VAN"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="DP" type="store">
+                        <!-- TW http://www.derksenprinters.com/contactus.shtml -->
+                        <placeName>Derksen Printers</placeName>
+                        <location when="1974-07-02">
+                            <geo>49.5245 -96.6814</geo>
+                            <address>
+                                <addrLine>377 Main St</addrLine>
+                                <addrLine corresp="#STE"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="HBCO" type="store">
+                        <!-- TW current location may not be the same http://www.hbc.com/storelocator/storedetails.asp?storeid=487-->
+                        <placeName>Hudson's Bay Storefront</placeName>
+                        <location from="1972">
+                            <geo>45.4260 -75.6926</geo>
+                            <address>
+                                <addrLine>73 Rideau St</addrLine>
+                                <addrLine corresp="#OTT"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="JP" type="store">
+                        <!-- TW n72.106-->
+                        <placeName>Jiffy Print</placeName>
+                        <location when="1972-12-01">
+                            <geo>49.2761 -123.1238</geo>
+                            <address>
+                                <addrLine>1179 Richards St</addrLine>
+                                <addrLine corresp="#VAN"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="MVS" type="store">
+                        <!-- SRS -->
+                        <placeName>Master Variety Store</placeName>
+                        <location notAfter="1978-06-01">
+                            <geo>42.9937 -81.2397</geo>
+                            <address>
+                                <addrLine>478 Central Ave</addrLine>
+                                <addrLine corresp="#LON"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="PRI" type="store">
+                        <!-- TW also labelled as "store" was an erotic boutique Don appears to be wrong about the time and location of this place. Wiki has it opening in 1974 at 1111 De Maisonneuve Boulevard http://en.wikipedia.org/wiki/Priape-->
+                        <placeName>Priape</placeName>
+                        <location from="1975" to="2013">
+                            <geo>45.5220 -73.5529</geo>
+                            <address>
+                                <addrLine>1661 Rue Sainte-Catherine E</addrLine>
+                                <addrLine corresp="#MON"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="ROFH" type="store">
+                        <!-- RS n77.215  http://www.yellowpages.ca/bus/Ontario/Toronto/Ryan-Odette-Funeral-Home/1374906.html -->
+                        <placeName>Ryan and Odette Funeral Home</placeName>
+                        <location notAfter="1977-08-03">
+                            <geo>43.6497 -79.4320</geo>
+                            <address>
+                                <addrLine>1498 Dundas St W</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="SCQ" type="store">
+                        <!-- SRS n78.97 https://en.wikipedia.org/wiki/Scotia_Square-->
+                        <placeName>Scotia Square</placeName>
+                        <location from="1967">
+                            <geo>44.6496 -63.5760</geo>
+                            <address>
+                                <addrLine>5201 Duke St</addrLine>
+                                <addrLine corresp="#HAL"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="SMM" type="store">
+                        <!-- RS n76.163-->
+                        <placeName>Steinberg’s Miracle Mart</placeName>
+                        <location notAfter="1976-09-29">
+                            <geo>45.3509 -75.7335</geo>
+                            <address>
+                                <addrLine>Merivale Rd and Meadowlands Dr</addrLine>
+                                <addrLine corresp="#NPN"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="STLM" type="store">
+                        <!-- SRS n78.49 https://en.wikipedia.org/wiki/St._Lawrence_Market-->
+                        <placeName from="1803">St. Lawrence Market</placeName>
+                        <location notAfter="1850">
+                            <geo>43.6487 -79.3715</geo>
+                            <address>
+                                <addrLine>137 Lower Jarvis St</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
 
-                        </place>
-                        <place xml:id="BST" type="theatre">
-                            <!-- SRS https://en.wikipedia.org/wiki/Bathurst_Street_Theatre -->
-                            <placeName>Bathurst Street Theatre</placeName>
-                            <location notBefore="1925">
-                                <geo>43.6635 -79.4109</geo>
-                                <address>
-                                    <addrLine>736 Bathurst St</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="BTHE" type="theatre">
-                            <!-- RS& http://cinematreasures.org/theaters/2101 Is now a church SRS: fixed dates -->
-                            <placeName>Broadway Theatre</placeName>
-                            <location from="1968" notBefore="1990">
-                                <geo>43.2551 -79.8595</geo>
-                                <address>
-                                    <addrLine>251 King William St</addrLine>
-                                    <addrLine corresp="#HAM"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="CIN" type="theatre">
-                            <!-- TW http://cinematreasures.org/theaters/2320-->
-                            <placeName>Cinecity</placeName>
-                            <location when="1973-04-06">
-                                <geo>43.6686 -79.3860</geo>
-                                <address>
-                                    <addrLine>6 Charles St E</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="CLT" type="theatre">
-                            <!-- TW  https://en.wikipedia.org/wiki/Koffler_Student_Centre possibly wrong-->
-                            <placeName>Central Library Theatre</placeName>
-                            <location when="1971-01">
-                                <geo>43.6589 -79.3967</geo>
-                                <address>
-                                    <addrLine>214 College St</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="CLUM" type="theatre">
-                            <!-- SRS https://en.wikipedia.org/wiki/List_of_cinemas_in_Toronto -->
-                            <placeName from="1916" to="1937">Garden Theatre</placeName>
-                            <placeName from="1937" to="1965">Garden Cinema</placeName>
-                            <placeName from="1965" to="1969">Elektra</placeName>
-                            <placeName from="1972" to="1980">Cinema Lumiere</placeName>
-                            <placeName from="1980" to="1983">Chang's Theatre</placeName>
-                            <placeName from="1985" to="1986">Cinema Lumiere</placeName>
-                            <location from="1916">
-                                <geo>43.6580 -79.4014</geo>
-                                <address>
-                                    <addrLine>290 College St</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="CMT" type="theatre">
-                            <!-- TW http://intermedia.vancouverartinthesixties.com/1969/067-->
-                            <placeName>Colonial Magic Theatre</placeName>
-                            <location when="1970-09-24">
-                                <geo>49.2830 -123.1154</geo>
-                                <address>
-                                    <addrLine>Seymour St and Dunsmuir St</addrLine>
-                                    <addrLine corresp="#VAN"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="COL" type="theatre">
-                            <!-- TW http://torontoist.com/2010/09/historicist_the_colonnades_city_within_a_city/-->
-                            <placeName>Colonnade</placeName>
-                            <location from="1963">
-                                <geo>43.6687 -79.3922</geo>
-                                <address>
-                                    <addrLine>131 Bloor St W</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="CTH" type="theatre">
-                            <!-- TW http://changingvancouver.wordpress.com/2013/11/04/capitol-theatre-granville-street/ -->
-                            <placeName>Capitol Theatre</placeName>
-                            <location from="1922" to="1976">
-                                <geo>49.2810 -123.1202</geo>
-                                <address>
-                                    <addrLine>320 Granville St</addrLine>
-                                    <addrLine corresp="#VAN"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="DF" type="theatre">
-                            <!-- SRS n78.289 -->
-                            <placeName>Dream Factory</placeName>
-                            <location notAfter="1978-09-05">
-                                <geo>43.6568 -79.3593</geo>
-                                <address>
-                                    <addrLine>496 Queen St E</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="ENC" type="theatre">
-                            <!-- TW n74.184-->
-                            <placeName>Encore Cinema</placeName>
-                            <location notAfter="1974-11">
-                                <geo>45.5071 -73.5526</geo>
-                                <address>
-                                    <addrLine>136 Rue Saint Paul E</addrLine>
-                                    <addrLine corresp="#MON"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="FLT" type="theatre">
-                            <!-- RS http://en.wikipedia.org/wiki/Factory_Theatre -->
-                            <placeName>Factory Lab Theatre</placeName>
-                            <location when="1970">
-                                <geo>43.6454 -79.4026</geo>
-                                <address>
-                                    <addrLine>125 Bathurst St</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="GVT" type="theatre">
-                            <placeName>Global Village theatre</placeName>
-                            <location notBefore="1969-07" notAfter="1974-06">
-                                <geo>43.3957 -79.2309</geo>
-                                <address>
-                                    <addrLine>17 Saint Nicholas St</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
+                    </place>
+                    <place xml:id="BST" type="theatre">
+                        <!-- SRS https://en.wikipedia.org/wiki/Bathurst_Street_Theatre -->
+                        <placeName>Bathurst Street Theatre</placeName>
+                        <location notBefore="1925">
+                            <geo>43.6635 -79.4109</geo>
+                            <address>
+                                <addrLine>736 Bathurst St</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="BTHE" type="theatre">
+                        <!-- RS& http://cinematreasures.org/theaters/2101 Is now a church SRS: fixed dates -->
+                        <placeName>Broadway Theatre</placeName>
+                        <location from="1968" notBefore="1990">
+                            <geo>43.2551 -79.8595</geo>
+                            <address>
+                                <addrLine>251 King William St</addrLine>
+                                <addrLine corresp="#HAM"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="CIN" type="theatre">
+                        <!-- TW http://cinematreasures.org/theaters/2320-->
+                        <placeName>Cinecity</placeName>
+                        <location when="1973-04-06">
+                            <geo>43.6686 -79.3860</geo>
+                            <address>
+                                <addrLine>6 Charles St E</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="CLT" type="theatre">
+                        <!-- TW  https://en.wikipedia.org/wiki/Koffler_Student_Centre possibly wrong-->
+                        <placeName>Central Library Theatre</placeName>
+                        <location when="1971-01">
+                            <geo>43.6589 -79.3967</geo>
+                            <address>
+                                <addrLine>214 College St</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="CLUM" type="theatre">
+                        <!-- SRS https://en.wikipedia.org/wiki/List_of_cinemas_in_Toronto -->
+                        <placeName from="1916" to="1937">Garden Theatre</placeName>
+                        <placeName from="1937" to="1965">Garden Cinema</placeName>
+                        <placeName from="1965" to="1969">Elektra</placeName>
+                        <placeName from="1972" to="1980">Cinema Lumiere</placeName>
+                        <placeName from="1980" to="1983">Chang's Theatre</placeName>
+                        <placeName from="1985" to="1986">Cinema Lumiere</placeName>
+                        <location from="1916">
+                            <geo>43.6580 -79.4014</geo>
+                            <address>
+                                <addrLine>290 College St</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="CMT" type="theatre">
+                        <!-- TW http://intermedia.vancouverartinthesixties.com/1969/067-->
+                        <placeName>Colonial Magic Theatre</placeName>
+                        <location when="1970-09-24">
+                            <geo>49.2830 -123.1154</geo>
+                            <address>
+                                <addrLine>Seymour St and Dunsmuir St</addrLine>
+                                <addrLine corresp="#VAN"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="COL" type="theatre">
+                        <!-- TW http://torontoist.com/2010/09/historicist_the_colonnades_city_within_a_city/-->
+                        <placeName>Colonnade</placeName>
+                        <location from="1963">
+                            <geo>43.6687 -79.3922</geo>
+                            <address>
+                                <addrLine>131 Bloor St W</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="CTH" type="theatre">
+                        <!-- TW http://changingvancouver.wordpress.com/2013/11/04/capitol-theatre-granville-street/ -->
+                        <placeName>Capitol Theatre</placeName>
+                        <location from="1922" to="1976">
+                            <geo>49.2810 -123.1202</geo>
+                            <address>
+                                <addrLine>320 Granville St</addrLine>
+                                <addrLine corresp="#VAN"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="DF" type="theatre">
+                        <!-- SRS n78.289 -->
+                        <placeName>Dream Factory</placeName>
+                        <location notAfter="1978-09-05">
+                            <geo>43.6568 -79.3593</geo>
+                            <address>
+                                <addrLine>496 Queen St E</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="ENC" type="theatre">
+                        <!-- TW n74.184-->
+                        <placeName>Encore Cinema</placeName>
+                        <location notAfter="1974-11">
+                            <geo>45.5071 -73.5526</geo>
+                            <address>
+                                <addrLine>136 Rue Saint Paul E</addrLine>
+                                <addrLine corresp="#MON"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="FLT" type="theatre">
+                        <!-- RS http://en.wikipedia.org/wiki/Factory_Theatre -->
+                        <placeName>Factory Lab Theatre</placeName>
+                        <location when="1970">
+                            <geo>43.6454 -79.4026</geo>
+                            <address>
+                                <addrLine>125 Bathurst St</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="GVT" type="theatre">
+                        <placeName>Global Village theatre</placeName>
+                        <location notBefore="1969-07" notAfter="1974-06">
+                            <geo>43.3957 -79.2309</geo>
+                            <address>
+                                <addrLine>17 Saint Nicholas St</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
                     <place xml:id="IST" type="theatre">
                         <!-- CM  https://en.wikipedia.org/wiki/Ed_Mirvish_Theatre-->
                         <placeName>Imperial Six Theatre</placeName>
@@ -8216,122 +8216,122 @@
                             </location>
                         </place>
                     </place>
-                        <place xml:id="JETH" type="theatre">
-                            <!-- TW  n70.22 -->
-                            <placeName>Jardin des Étoile de Terre des Hommes</placeName>
-                            <location notAfter="1970-08">
-                                <geo>45.5269 -73.5348</geo>
-                                <address>
-                                    <addrLine>Avenue du Port</addrLine>
-                                    <addrLine corresp="#MON"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="LP" type="theatre">
-                            <!-- TW http://cinematreasures.org/theaters/2601 SRS: fixed dates-->
-                            <placeName>Le Parisien Theatre</placeName>
-                            <location from="1917" to="2007-04-12">
-                                <geo>45.5046 -73.5681</geo>
-                                <address>
-                                    <addrLine>480 Rue Sainte-Catherine O</addrLine>
-                                    <addrLine corresp="#MON"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="MAST" type="theatre">
-                            <!-- SRS not really a theatre, but building is notable for its auditorium used as a concert venue for many years-->
-                            <!-- SRS https://en.wikipedia.org/wiki/Masonic_Temple_(Toronto) -->
-                            <placeName>Masonic Temple (Toronto)</placeName>
-                            <location from="1918-01-01">
-                                <geo>43.6707 -79.3918</geo>
-                                <address>
-                                    <addrLine>888 Yonge St</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="MASY" type="theatre">
-                            <!-- SRS https://en.wikipedia.org/wiki/Massey_Hall-->
-                            <placeName>Massey Hall</placeName>
-                            <location from="1894">
-                                <geo>43.6539 -79.3790</geo>
-                                <address>
-                                    <addrLine>178 Victoria St</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="MH" type="theatre">
-                            <!-- SRS http://thedanforth.com/ -->
-                            <!-- CV https://en.wikipedia.org/wiki/The_Music_Hall_(Toronto) -->
-                            <placeName from="1919" to="1923">Allen's Danforth Theater</placeName>
-                            <placeName from="1929" to="1969">Century Theater</placeName>
-                            <placeName from="1970" to="1978">Titania Theater</placeName>
-                            <placeName from="1978" to="2011">The Music Hall</placeName>
-                            <placeName from="2011">Danforth Music Hall</placeName>
-                            <location from="1919">
-                                <geo>43.6762 -79.3570</geo>
-                                <address>
-                                    <addrLine>147 Danforth Ave</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="NIT" type="theatre">
-                            <!-- JB https://en.wikipedia.org/wiki/Nightwood_Theatre-->
-                            <placeName>Nightwood Theatre</placeName>
-                            <location from="1979">
-                                <geo>43.6506 -79.3579</geo>
-                                <address>
-                                    <addrLine>15 Case Goods Ln</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="NYT" type="theatre">
-                            <!-- TW https://en.wikipedia.org/wiki/Panasonic_Theatre -->
-                            <placeName>New Yorker Theatre</placeName>
-                            <location from="1911">
-                                <geo>43.6680 -79.3855</geo>
-                                <address>
-                                    <addrLine>651 Yonge St</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="OLT" type="theatre">
-                            <!-- TW according to this http://www.ottawalittletheatre.com/cm1.cfm?fid=44&lang=1&html=the_history_of_olt.html there is a "Little Theatre" that once showed "Camelot" but no "Camelot Little Theatre"-->
-                            <placeName>Camelot Little Theatre</placeName>
-                            <location from="1913">
-                                <geo>45.4282 -75.6855</geo>
-                                <address>
-                                    <addrLine>400 King Edward Ave</addrLine>
-                                    <addrLine corresp="#OTT"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="OPLA" type="theatre">
-                            <!-- TW https://biblioottawalibrary.ca/en/content/auditorium  https://en.wikipedia.org/wiki/Ottawa_Public_Library-->
-                            <placeName>Ottawa Public Library Auditorium</placeName>
-                            <location from="1906">
-                                <geo>45.4202 -75.6953</geo>
-                                <address>
-                                    <addrLine>120 Metcalfe St</addrLine>
-                                    <addrLine corresp="#OTT"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="OY" type="theatre">
-                            <!-- RS  https://en.wikipedia.org/wiki/List_of_cinemas_in_Toronto-->
-                            <placeName>Odeon York</placeName>
-                            <location from="1969" to="2001">
-                                <geo>43.7067 -79.3983</geo>
-                                <address>
-                                    <addrLine>1 Eglinton Ave E</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
+                    <place xml:id="JETH" type="theatre">
+                        <!-- TW  n70.22 -->
+                        <placeName>Jardin des Étoile de Terre des Hommes</placeName>
+                        <location notAfter="1970-08">
+                            <geo>45.5269 -73.5348</geo>
+                            <address>
+                                <addrLine>Avenue du Port</addrLine>
+                                <addrLine corresp="#MON"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="LP" type="theatre">
+                        <!-- TW http://cinematreasures.org/theaters/2601 SRS: fixed dates-->
+                        <placeName>Le Parisien Theatre</placeName>
+                        <location from="1917" to="2007-04-12">
+                            <geo>45.5046 -73.5681</geo>
+                            <address>
+                                <addrLine>480 Rue Sainte-Catherine O</addrLine>
+                                <addrLine corresp="#MON"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="MAST" type="theatre">
+                        <!-- SRS not really a theatre, but building is notable for its auditorium used as a concert venue for many years-->
+                        <!-- SRS https://en.wikipedia.org/wiki/Masonic_Temple_(Toronto) -->
+                        <placeName>Masonic Temple (Toronto)</placeName>
+                        <location from="1918-01-01">
+                            <geo>43.6707 -79.3918</geo>
+                            <address>
+                                <addrLine>888 Yonge St</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="MASY" type="theatre">
+                        <!-- SRS https://en.wikipedia.org/wiki/Massey_Hall-->
+                        <placeName>Massey Hall</placeName>
+                        <location from="1894">
+                            <geo>43.6539 -79.3790</geo>
+                            <address>
+                                <addrLine>178 Victoria St</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="MH" type="theatre">
+                        <!-- SRS http://thedanforth.com/ -->
+                        <!-- CV https://en.wikipedia.org/wiki/The_Music_Hall_(Toronto) -->
+                        <placeName from="1919" to="1923">Allen's Danforth Theater</placeName>
+                        <placeName from="1929" to="1969">Century Theater</placeName>
+                        <placeName from="1970" to="1978">Titania Theater</placeName>
+                        <placeName from="1978" to="2011">The Music Hall</placeName>
+                        <placeName from="2011">Danforth Music Hall</placeName>
+                        <location from="1919">
+                            <geo>43.6762 -79.3570</geo>
+                            <address>
+                                <addrLine>147 Danforth Ave</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="NIT" type="theatre">
+                        <!-- JB https://en.wikipedia.org/wiki/Nightwood_Theatre-->
+                        <placeName>Nightwood Theatre</placeName>
+                        <location from="1979">
+                            <geo>43.6506 -79.3579</geo>
+                            <address>
+                                <addrLine>15 Case Goods Ln</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="NYT" type="theatre">
+                        <!-- TW https://en.wikipedia.org/wiki/Panasonic_Theatre -->
+                        <placeName>New Yorker Theatre</placeName>
+                        <location from="1911">
+                            <geo>43.6680 -79.3855</geo>
+                            <address>
+                                <addrLine>651 Yonge St</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="OLT" type="theatre">
+                        <!-- TW according to this http://www.ottawalittletheatre.com/cm1.cfm?fid=44&lang=1&html=the_history_of_olt.html there is a "Little Theatre" that once showed "Camelot" but no "Camelot Little Theatre"-->
+                        <placeName>Camelot Little Theatre</placeName>
+                        <location from="1913">
+                            <geo>45.4282 -75.6855</geo>
+                            <address>
+                                <addrLine>400 King Edward Ave</addrLine>
+                                <addrLine corresp="#OTT"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="OPLA" type="theatre">
+                        <!-- TW https://biblioottawalibrary.ca/en/content/auditorium  https://en.wikipedia.org/wiki/Ottawa_Public_Library-->
+                        <placeName>Ottawa Public Library Auditorium</placeName>
+                        <location from="1906">
+                            <geo>45.4202 -75.6953</geo>
+                            <address>
+                                <addrLine>120 Metcalfe St</addrLine>
+                                <addrLine corresp="#OTT"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="OY" type="theatre">
+                        <!-- RS  https://en.wikipedia.org/wiki/List_of_cinemas_in_Toronto-->
+                        <placeName>Odeon York</placeName>
+                        <location from="1969" to="2001">
+                            <geo>43.7067 -79.3983</geo>
+                            <address>
+                                <addrLine>1 Eglinton Ave E</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
                     <place xml:id="OHA" type="theatre">
                         <!-- CM http://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=6508-->
                         <placeName>Oddfellows Hall</placeName>
@@ -8343,430 +8343,427 @@
                             </address>
                         </location>
                     </place>
-                        <place xml:id="PCIN" type="theatre">
-                            <!-- RS https://en.wikipedia.org/wiki/Pacific_Cin%C3%A9math%C3%A8que-->
-                            <placeName>Pacific Cinematheque</placeName>
-                            <location from="1972">
-                                <geo>49.2786 -123.1263</geo>
-                                <address>
-                                    <addrLine>1131 Howe St</addrLine>
-                                    <addrLine corresp="#VAN"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="PCT" type="theatre">
-                            <!-- JB https://en.wikipedia.org/wiki/Phoenix_Concert_Theatre-->
-                            <placeName>Phoenix Theatre</placeName>
-                            <location notAfter="1976-04-20">
-                                <geo>43.6646 -79.3738</geo>
-                                <address>
-                                    <addrLine>410 Sherbourne St</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="PHT" type="theatre">
-                            <!-- SRS n78.58, doesn't exist anymore. don't know the address of the building but some detective work got me pretty close: https://news.google.com/newspapers?nid=1946&dat=19790221&id=kIY1AAAAIBAJ&sjid=56EFAAAAIBAJ&pg=2559,2711677&hl=en -->
-                            <placeName>Phoenix Theatre</placeName>
-                            <location>
-                                <geo>45.4940 -73.5811</geo>
-                                <address>
-                                    <addrLine>Boulevard de Maisonneuve</addrLine>
-                                    <addrLine corresp="#MON"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="PAT" type="theatre">
-                            <!-- SRS https://en.wikipedia.org/wiki/Poor_Alex_Theatre -->
-                            <placeName>Poor Alex Theatre</placeName>
-                            <location to="2005-08">
-                                <geo>43.6654 -79.4076</geo>
-                                <address>
-                                    <addrLine>296 Brunswick Ave</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="PRT" type="theatre">
-                            <!-- JB http://scaa.usask.ca/gallery/uofs_events/articles/1998.php -->
-                            <placeName>Place Riel Theatre</placeName>
-                            <location from="1975" to="1998">
-                                <geo>52.1309 -106.6380</geo>
-                                <address>
-                                    <addrLine>9 Campus Dr</addrLine>
-                                    <addrLine corresp="#SAS"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="QET" type="theatre">
-                            <!-- SRS https://en.wikipedia.org/wiki/Queen_Elizabeth_Theatre -->
-                            <placeName>Queen Elizabeth Theatre</placeName>
-                            <location from="1959-06">
-                                <geo>49.2803 -123.1124</geo>
-                                <address>
-                                    <addrLine>650 Hamilton St</addrLine>
-                                    <addrLine corresp="#VAN"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="RAT" type="theatre">
-                            <!-- TW https://en.wikipedia.org/wiki/Royal_Alexandra_Theatre  -->
-                            <placeName>Royal Alexandria theatre</placeName>
-                            <location from="1907">
-                                <geo>43.3850 -79.2315</geo>
-                                <address>
-                                    <addrLine>260 King St W</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="RT" type="theatre">
-                            <!-- TW https://en.wikipedia.org/wiki/Princess_Theatre_(Edmonton) -->
-                            <placeName>Rialto Theatre</placeName>
-                            <location from="1910" to="1987">
-                                <geo>53.5179 -113.4963</geo>
-                                <address>
-                                    <addrLine>10337 Whyte Ave</addrLine>
-                                    <addrLine corresp="#EDM"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="RTH" type="theatre">
-                            <!-- JB http://www.ryerson.ca/theatre/-->
-                            <placeName>Ryerson Theatre</placeName>
-                            <location notAfter="1976-06-28">
-                                <geo>43.6595 -79.3798</geo>
-                                <address>
-                                    <addrLine>43 Gerrard St E</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="SBC" type="theatre">
-                            <!-- TW http://www.canadiantheatre.com/dict.pl?term=Saidye%20Bronfman%20Centre-->
-                            <placeName>Saidye Bronfman Centre</placeName>
-                            <location from="1967">
-                                <geo>45.4888 -73.6357</geo>
-                                <address>
-                                    <addrLine>5170 Chemin de la Côte</addrLine>
-                                    <addrLine corresp="#MON"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="SPRA" type="theatre">
-                            <!-- SRS https://journals.lib.unb.ca/index.php/tric/article/view/7521/8580 n78.318 -->
-                            <placeName>Spratts Ark Theatre</placeName>
-                            <location notBefore="1976">
-                                <geo>49.2775 -123.1216</geo>
-                                <address>
-                                    <addrLine>1036 Richards St</addrLine>
-                                    <addrLine corresp="#VAN"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="TCT" type="theatre">
-                            <!-- TW got the address off a TCT matchbook on ebay http://www.ebay.com/itm/351244436464-->
-                            <placeName>Teller's Cage Theatre</placeName>
-                            <location when="1975-03">
-                                <geo>43.6485 -79.3793</geo>
-                                <address>
-                                    <addrLine>Downstairs Commerce Ct Wellington St and Bay
-                                        St</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="TEAST" type="theatre">
-                            <!-- RS n77.278-->
-                            <placeName>Theatre East</placeName>
-                            <country>United States</country>
-                            <location notAfter="1977-10-18">
-                                <geo>40.7620 -73.9653</geo>
-                                <address>
-                                    <addrLine>211 East 60 St</addrLine>
-                                    <addrLine corresp="#NEW"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="TITD" type="theatre">
-                            <placeName>Theatre-in-the-Dell</placeName>
-                            <location when="1969-07">
-                                <geo>43.6560 -79.3901</geo>
-                                <address>
-                                    <addrLine><!-- JB new address from n77.103 -->300 Simcoe St </addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="TM" type="theatre">
-                            <!-- TW https://en.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_Maisonneuve-->
-                            <placeName>Théâtre Maisonneuve</placeName>
-                            <location from="1967">
-                                <geo>45.5088 -73.5658</geo>
-                                <address>
-                                    <addrLine>175 Rue Sainte-Catherine O</addrLine>
-                                    <addrLine corresp="#MON"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="TNM" type="theatre">
-                            <!-- SRS https://en.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_du_Nouveau_Monde -->
-                            <placeName>Théâtre du Nouveau Monde</placeName>
-                            <location from="1951">
-                                <geo>45.5086 -73.5641</geo>
-                                <address>
-                                    <addrLine>84 Rue St-Catherine O</addrLine>
-                                    <addrLine corresp="#MON"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="TQS" type="theatre">
-                            <!-- TW https://en.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_de_Quat%27Sous -->
-                            <placeName>Théâtre de Quat'Sous</placeName>
-                            <location notBefore="1970-02-18" notAfter="1973-05-10">
-                                <geo>45.5159 -73.5743</geo>
-                                <address>
-                                    <addrLine>100 Ave des Pins E</addrLine>
-                                    <addrLine corresp="#MON"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="TSD" type="theatre">
-                            <placeName>Theatre Saint-Denis</placeName>
-                            <location notBefore="1964-03-20" notAfter="1971-06-09">
-                                <geo>43.6544 -79.3820</geo>
-                                <address>
-                                    <addrLine>1594 Rue Saint-Denis</addrLine>
-                                    <addrLine corresp="#MON"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="TT" type="theatre">
-                            <!-- TW http://en.wikipedia.org/wiki/Tarragon_Theatre-->
-                            <placeName>Tarragon Theatre</placeName>
-                            <location from="1970">
-                                <geo>43.6748 -79.4127</geo>
-                                <address>
-                                    <addrLine>30 Bridgman Ave</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="TTT" type="theatre">
-                            <!-- JB http://www.profilecanada.com/companydetail.cfm?company=568952_Toronto_Truck_Theatre_Prod_Ltd_Toronto_ON n77.144 -->
-                            <placeName>Toronto Truck Theatre</placeName>
-                            <location notAfter="1977-05-05">
-                                <geo>43.6749 -79.3919</geo>
-                                <address>
-                                    <addrLine>94 Belmont St</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="TUS" type="theatre">
-                            <!-- TW n73.118 -->
-                            <placeName>Theatre Upstairs</placeName>
-                            <location notAfter="1973-10-25">
-                                <geo>43.6544 -79.3820</geo>
-                                <address>
-                                    <addrLine>11 Trinity Sq</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="TWP" type="theatre">
-                            <!-- SRS n78.141  http://torontoplaques.com/Pages/George_Luscombe.html -->
-                            <placeName>Toronto Workshop Productions</placeName>
-                            <location from="1967">
-                                <geo>43.6633 -79.3830</geo>
-                                <address>
-                                    <addrLine>12 Alexander St</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="NEL" type="centre">
-                            <!-- TW http://www.nellies.org/about/herstory/ -->
-                            <placeName>Nellie's</placeName>
-                            <location from="1973">
-                                <geo>43.6593 -79.3481</geo>
-                                <address>
-                                    <addrLine>754 Queen St E</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="JC" type="college">
-                            <!-- TW http://jarviscollegiate.com/ -->
-                            <placeName>Jarvis Collegiate</placeName>
-                            <location from="1807">
-                                <geo>43.6662 -79.3780</geo>
-                                <address>
-                                    <addrLine>495 Jarvis St</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="JMOLAPT" type="residence">
-                            <placeName>Jearld Moldenhauer's Apartment</placeName>
-                            <location notAfter="1970">
-                                <geo>43.6723 -79.4806</geo>
-                                <address>
-                                    <addrLine>65 Kendal Ave Apt 8</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="CRISPBUD" type="bar">
-                            <!-- SRS two establishments, same building. n78.186 -->
-                            <placeName from="1978-05" to="1978-10-29">Buddy's Backroom Bar</placeName>
-                            <location>
-                                <geo>43.6598 -79.3788</geo>
-                                <address>
-                                    <addrLine>64 Gerrard St E</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="FBN" type="bar">
-                            <!-- SRS -->
-                            <placeName>Fly By Night</placeName>
-                            <location>
-                                <geo>43.6576 -79.3733</geo>
-                                <address>
-                                    <addrLine>212 Dundas St E</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="GUILLO" type="bar">
-                            <!-- TW  appendix 3-->
-                            <placeName>La Guillotine</placeName>
-                            <location>
-                                <geo>45.4972 -73.5737</geo>
-                                <address>
-                                    <addrLine>1174 Rue de la Montagne</addrLine>
-                                    <addrLine corresp="#MON"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="SOURCE" type="bar">
-                            <!-- TW  appendix 3-->
-                            <placeName>La Source</placeName>
-                            <location>
-                                <geo>45.4960 -73.5802</geo>
-                                <address>
-                                    <addrLine>1174 Rue Guy</addrLine>
-                                    <addrLine corresp="#MON"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="BGCC" type="address">
-                            <!-- SRS n78.321 -->
-                            <placeName>Brampton Golf and Country Club</placeName>
-                            <location>
-                                <geo>43.6647 -79.7144</geo>
-                                <address>
-                                    <addrLine>7700 Kennedy Rd</addrLine>
-                                    <addrLine corresp="#BR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="ECC" type="government_building">
-                            <!-- CV -->
-                            <placeName>Essex County Court</placeName>
-                            <location>
-                                <geo>42.31843 -83.03671</geo>
-                                <address>
-                                    <addrLine>245 Windsor Ave</addrLine>
-                                    <addrLine corresp="#WIND"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="FBC" type="church">
-                            <!-- CV -->
-                            <placeName>Faith Baptist Church</placeName>
-                            <location>
-                                <geo>43.472268 -79.696512</geo>
-                                <address>
-                                    <addrLine>1415 Trafalgar Rd</addrLine>
-                                    <addrLine corresp="#OAK"/>
-                                </address>
-                            </location>
-                        </place>
-                        
-                        <place xml:id="ALTB" type="bookstore">
-                            <!-- CV located inside the Turret Gay Community Center, http://gay.hfxns.org/AlternateBookShop-->
-                            <placeName>Alternate Bookstore</placeName>
-                            <location>
-                                <geo>44.64591 -63.57353</geo>
-                                <address>
-                                    <addrLine>1588 Barrington Street</addrLine>
-                                    <addrLine corresp="#HAL"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="MFP" type="prison">
-                            <!-- CV http://www.csc-scc.gc.ca/institutions/001002-5005-eng.shtml-->
-                            <placeName>Matsqui Federal Penitentiary</placeName>
-                            <location>
-                                <geo>49.03109 -122.30032</geo>
-                                <address>
-                                    <addrLine>33344 King Road</addrLine>
-                                    <addrLine corresp="#ABB"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="BBB" type="bar">
-                            <!-- CV n.79.57-->
-                            <placeName>Buddy’s Backroom Bar</placeName>
-                            <location>
-                                <geo>43.66117 -79.37662</geo>
-                                <address>
-                                    <addrLine>370 Church Street</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="OBC" type="college">
-                            <!-- CV https://www.tyndale.ca/about/history -->
-                            <placeName from="1894" to="1912">Toronto Bible Training
-                                School</placeName>
-                            <placeName from="1912" to="1998">Toronto Bible College</placeName>
-                            <placeName from="1968" to="1998">Ontario Bible College</placeName>
-                            <placeName from="1998" to="2003">Tyndale College</placeName>
-                            <placeName from="2003">Tyndale University College &amp;
-                                Seminary</placeName>
-                            <location>
-                                <geo>43.797390 -79.392183</geo>
-                                <address>
-                                    <addrLine>3377 Bayview Ave</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="GHDCC" type="centre">
-                            <!-- CV n.79.67-->
-                            <placeName>G.H. Dawe Community Centre</placeName>
-                            <location>
-                                <geo>52.287758 -113.832757</geo>
-                                <address>
-                                    <addrLine>56 Holt St</addrLine>
-                                    <addrLine corresp="#RD"/>
-                                </address>
-                            </location>
-                        </place>
-                        <place xml:id="UNB" type="college">
-                            <!-- CV -->
-                            <placeName>University of New Brunswick</placeName>
-                            <location>
-                                <geo>45.945915 -66.641320</geo>
-                                <address>
-                                    <addrLine>3 Bailey Drive</addrLine>
-                                    <addrLine corresp="#FRE"/>
-                                </address>
-                            </location>
-                        </place>
+                    <place xml:id="PCIN" type="theatre">
+                        <!-- RS https://en.wikipedia.org/wiki/Pacific_Cin%C3%A9math%C3%A8que-->
+                        <placeName>Pacific Cinematheque</placeName>
+                        <location from="1972">
+                            <geo>49.2786 -123.1263</geo>
+                            <address>
+                                <addrLine>1131 Howe St</addrLine>
+                                <addrLine corresp="#VAN"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="PCT" type="theatre">
+                        <!-- JB https://en.wikipedia.org/wiki/Phoenix_Concert_Theatre-->
+                        <placeName>Phoenix Theatre</placeName>
+                        <location notAfter="1976-04-20">
+                            <geo>43.6646 -79.3738</geo>
+                            <address>
+                                <addrLine>410 Sherbourne St</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="PHT" type="theatre">
+                        <!-- SRS n78.58, doesn't exist anymore. don't know the address of the building but some detective work got me pretty close: https://news.google.com/newspapers?nid=1946&dat=19790221&id=kIY1AAAAIBAJ&sjid=56EFAAAAIBAJ&pg=2559,2711677&hl=en -->
+                        <placeName>Phoenix Theatre</placeName>
+                        <location>
+                            <geo>45.4940 -73.5811</geo>
+                            <address>
+                                <addrLine>Boulevard de Maisonneuve</addrLine>
+                                <addrLine corresp="#MON"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="PAT" type="theatre">
+                        <!-- SRS https://en.wikipedia.org/wiki/Poor_Alex_Theatre -->
+                        <placeName>Poor Alex Theatre</placeName>
+                        <location to="2005-08">
+                            <geo>43.6654 -79.4076</geo>
+                            <address>
+                                <addrLine>296 Brunswick Ave</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="PRT" type="theatre">
+                        <!-- JB http://scaa.usask.ca/gallery/uofs_events/articles/1998.php -->
+                        <placeName>Place Riel Theatre</placeName>
+                        <location from="1975" to="1998">
+                            <geo>52.1309 -106.6380</geo>
+                            <address>
+                                <addrLine>9 Campus Dr</addrLine>
+                                <addrLine corresp="#SAS"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="QET" type="theatre">
+                        <!-- SRS https://en.wikipedia.org/wiki/Queen_Elizabeth_Theatre -->
+                        <placeName>Queen Elizabeth Theatre</placeName>
+                        <location from="1959-06">
+                            <geo>49.2803 -123.1124</geo>
+                            <address>
+                                <addrLine>650 Hamilton St</addrLine>
+                                <addrLine corresp="#VAN"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="RAT" type="theatre">
+                        <!-- TW https://en.wikipedia.org/wiki/Royal_Alexandra_Theatre  -->
+                        <placeName>Royal Alexandria theatre</placeName>
+                        <location from="1907">
+                            <geo>43.3850 -79.2315</geo>
+                            <address>
+                                <addrLine>260 King St W</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="RT" type="theatre">
+                        <!-- TW https://en.wikipedia.org/wiki/Princess_Theatre_(Edmonton) -->
+                        <placeName>Rialto Theatre</placeName>
+                        <location from="1910" to="1987">
+                            <geo>53.5179 -113.4963</geo>
+                            <address>
+                                <addrLine>10337 Whyte Ave</addrLine>
+                                <addrLine corresp="#EDM"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="RTH" type="theatre">
+                        <!-- JB http://www.ryerson.ca/theatre/-->
+                        <placeName>Ryerson Theatre</placeName>
+                        <location notAfter="1976-06-28">
+                            <geo>43.6595 -79.3798</geo>
+                            <address>
+                                <addrLine>43 Gerrard St E</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="SBC" type="theatre">
+                        <!-- TW http://www.canadiantheatre.com/dict.pl?term=Saidye%20Bronfman%20Centre-->
+                        <placeName>Saidye Bronfman Centre</placeName>
+                        <location from="1967">
+                            <geo>45.4888 -73.6357</geo>
+                            <address>
+                                <addrLine>5170 Chemin de la Côte</addrLine>
+                                <addrLine corresp="#MON"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="SPRA" type="theatre">
+                        <!-- SRS https://journals.lib.unb.ca/index.php/tric/article/view/7521/8580 n78.318 -->
+                        <placeName>Spratts Ark Theatre</placeName>
+                        <location notBefore="1976">
+                            <geo>49.2775 -123.1216</geo>
+                            <address>
+                                <addrLine>1036 Richards St</addrLine>
+                                <addrLine corresp="#VAN"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="TCT" type="theatre">
+                        <!-- TW got the address off a TCT matchbook on ebay http://www.ebay.com/itm/351244436464-->
+                        <placeName>Teller's Cage Theatre</placeName>
+                        <location when="1975-03">
+                            <geo>43.6485 -79.3793</geo>
+                            <address>
+                                <addrLine>Downstairs Commerce Ct Wellington St and Bay St</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="TEAST" type="theatre">
+                        <!-- RS n77.278-->
+                        <placeName>Theatre East</placeName>
+                        <country>United States</country>
+                        <location notAfter="1977-10-18">
+                            <geo>40.7620 -73.9653</geo>
+                            <address>
+                                <addrLine>211 East 60 St</addrLine>
+                                <addrLine corresp="#NEW"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="TITD" type="theatre">
+                        <placeName>Theatre-in-the-Dell</placeName>
+                        <location when="1969-07">
+                            <geo>43.6560 -79.3901</geo>
+                            <address>
+                                <addrLine><!-- JB new address from n77.103 -->300 Simcoe St </addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="TM" type="theatre">
+                        <!-- TW https://en.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_Maisonneuve-->
+                        <placeName>Théâtre Maisonneuve</placeName>
+                        <location from="1967">
+                            <geo>45.5088 -73.5658</geo>
+                            <address>
+                                <addrLine>175 Rue Sainte-Catherine O</addrLine>
+                                <addrLine corresp="#MON"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="TNM" type="theatre">
+                        <!-- SRS https://en.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_du_Nouveau_Monde -->
+                        <placeName>Théâtre du Nouveau Monde</placeName>
+                        <location from="1951">
+                            <geo>45.5086 -73.5641</geo>
+                            <address>
+                                <addrLine>84 Rue St-Catherine O</addrLine>
+                                <addrLine corresp="#MON"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="TQS" type="theatre">
+                        <!-- TW https://en.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_de_Quat%27Sous -->
+                        <placeName>Théâtre de Quat'Sous</placeName>
+                        <location notBefore="1970-02-18" notAfter="1973-05-10">
+                            <geo>45.5159 -73.5743</geo>
+                            <address>
+                                <addrLine>100 Ave des Pins E</addrLine>
+                                <addrLine corresp="#MON"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="TSD" type="theatre">
+                        <placeName>Theatre Saint-Denis</placeName>
+                        <location notBefore="1964-03-20" notAfter="1971-06-09">
+                            <geo>43.6544 -79.3820</geo>
+                            <address>
+                                <addrLine>1594 Rue Saint-Denis</addrLine>
+                                <addrLine corresp="#MON"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="TT" type="theatre">
+                        <!-- TW http://en.wikipedia.org/wiki/Tarragon_Theatre-->
+                        <placeName>Tarragon Theatre</placeName>
+                        <location from="1970">
+                            <geo>43.6748 -79.4127</geo>
+                            <address>
+                                <addrLine>30 Bridgman Ave</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="TTT" type="theatre">
+                        <!-- JB http://www.profilecanada.com/companydetail.cfm?company=568952_Toronto_Truck_Theatre_Prod_Ltd_Toronto_ON n77.144 -->
+                        <placeName>Toronto Truck Theatre</placeName>
+                        <location notAfter="1977-05-05">
+                            <geo>43.6749 -79.3919</geo>
+                            <address>
+                                <addrLine>94 Belmont St</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="TUS" type="theatre">
+                        <!-- TW n73.118 -->
+                        <placeName>Theatre Upstairs</placeName>
+                        <location notAfter="1973-10-25">
+                            <geo>43.6544 -79.3820</geo>
+                            <address>
+                                <addrLine>11 Trinity Sq</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="TWP" type="theatre">
+                        <!-- SRS n78.141  http://torontoplaques.com/Pages/George_Luscombe.html -->
+                        <placeName>Toronto Workshop Productions</placeName>
+                        <location from="1967">
+                            <geo>43.6633 -79.3830</geo>
+                            <address>
+                                <addrLine>12 Alexander St</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="NEL" type="centre">
+                        <!-- TW http://www.nellies.org/about/herstory/ -->
+                        <placeName>Nellie's</placeName>
+                        <location from="1973">
+                            <geo>43.6593 -79.3481</geo>
+                            <address>
+                                <addrLine>754 Queen St E</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="JC" type="college">
+                        <!-- TW http://jarviscollegiate.com/ -->
+                        <placeName>Jarvis Collegiate</placeName>
+                        <location from="1807">
+                            <geo>43.6662 -79.3780</geo>
+                            <address>
+                                <addrLine>495 Jarvis St</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="JMOLAPT" type="residence">
+                        <placeName>Jearld Moldenhauer's Apartment</placeName>
+                        <location notAfter="1970">
+                            <geo>43.6723 -79.4806</geo>
+                            <address>
+                                <addrLine>65 Kendal Ave Apt 8</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="CRISPBUD" type="bar">
+                        <!-- SRS two establishments, same building. n78.186 -->
+                        <placeName from="1978-05" to="1978-10-29">Buddy's Backroom Bar</placeName>
+                        <location>
+                            <geo>43.6598 -79.3788</geo>
+                            <address>
+                                <addrLine>64 Gerrard St E</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="FBN" type="bar">
+                        <!-- SRS -->
+                        <placeName>Fly By Night</placeName>
+                        <location>
+                            <geo>43.6576 -79.3733</geo>
+                            <address>
+                                <addrLine>212 Dundas St E</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="GUILLO" type="bar">
+                        <!-- TW  appendix 3-->
+                        <placeName>La Guillotine</placeName>
+                        <location>
+                            <geo>45.4972 -73.5737</geo>
+                            <address>
+                                <addrLine>1174 Rue de la Montagne</addrLine>
+                                <addrLine corresp="#MON"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="SOURCE" type="bar">
+                        <!-- TW  appendix 3-->
+                        <placeName>La Source</placeName>
+                        <location>
+                            <geo>45.4960 -73.5802</geo>
+                            <address>
+                                <addrLine>1174 Rue Guy</addrLine>
+                                <addrLine corresp="#MON"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="BGCC" type="address">
+                        <!-- SRS n78.321 -->
+                        <placeName>Brampton Golf and Country Club</placeName>
+                        <location>
+                            <geo>43.6647 -79.7144</geo>
+                            <address>
+                                <addrLine>7700 Kennedy Rd</addrLine>
+                                <addrLine corresp="#BR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="ECC" type="government_building">
+                        <!-- CV -->
+                        <placeName>Essex County Court</placeName>
+                        <location>
+                            <geo>42.31843 -83.03671</geo>
+                            <address>
+                                <addrLine>245 Windsor Ave</addrLine>
+                                <addrLine corresp="#WIND"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="FBC" type="church">
+                        <!-- CV -->
+                        <placeName>Faith Baptist Church</placeName>
+                        <location>
+                            <geo>43.472268 -79.696512</geo>
+                            <address>
+                                <addrLine>1415 Trafalgar Rd</addrLine>
+                                <addrLine corresp="#OAK"/>
+                            </address>
+                        </location>
+                    </place>
+
+                    <place xml:id="ALTB" type="bookstore">
+                        <!-- CV located inside the Turret Gay Community Center, http://gay.hfxns.org/AlternateBookShop-->
+                        <placeName>Alternate Bookstore</placeName>
+                        <location>
+                            <geo>44.64591 -63.57353</geo>
+                            <address>
+                                <addrLine>1588 Barrington Street</addrLine>
+                                <addrLine corresp="#HAL"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="MFP" type="prison">
+                        <!-- CV http://www.csc-scc.gc.ca/institutions/001002-5005-eng.shtml-->
+                        <placeName>Matsqui Federal Penitentiary</placeName>
+                        <location>
+                            <geo>49.03109 -122.30032</geo>
+                            <address>
+                                <addrLine>33344 King Road</addrLine>
+                                <addrLine corresp="#ABB"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="BBB" type="bar">
+                        <!-- CV n.79.57-->
+                        <placeName>Buddy’s Backroom Bar</placeName>
+                        <location>
+                            <geo>43.66117 -79.37662</geo>
+                            <address>
+                                <addrLine>370 Church Street</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="OBC" type="college">
+                        <!-- CV https://www.tyndale.ca/about/history -->
+                        <placeName from="1894" to="1912">Toronto Bible Training School</placeName>
+                        <placeName from="1912" to="1998">Toronto Bible College</placeName>
+                        <placeName from="1968" to="1998">Ontario Bible College</placeName>
+                        <placeName from="1998" to="2003">Tyndale College</placeName>
+                        <placeName from="2003">Tyndale University College &amp; Seminary</placeName>
+                        <location>
+                            <geo>43.797390 -79.392183</geo>
+                            <address>
+                                <addrLine>3377 Bayview Ave</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="GHDCC" type="centre">
+                        <!-- CV n.79.67-->
+                        <placeName>G.H. Dawe Community Centre</placeName>
+                        <location>
+                            <geo>52.287758 -113.832757</geo>
+                            <address>
+                                <addrLine>56 Holt St</addrLine>
+                                <addrLine corresp="#RD"/>
+                            </address>
+                        </location>
+                    </place>
+                    <place xml:id="UNB" type="college">
+                        <!-- CV -->
+                        <placeName>University of New Brunswick</placeName>
+                        <location>
+                            <geo>45.945915 -66.641320</geo>
+                            <address>
+                                <addrLine>3 Bailey Drive</addrLine>
+                                <addrLine corresp="#FRE"/>
+                            </address>
+                        </location>
+                    </place>
                     <place xml:id="HPB" type="park">
                         <!-- CV public beach-->
                         <placeName>Hanlan's Point Beach</placeName>
@@ -8799,7 +8796,7 @@
                                 <addrLine corresp="#HAL"/>
                             </address>
                         </location>
-                    </place> 
+                    </place>
                     <place type="city" xml:id="HULLE">
                         <!-- RS -->
                         <placeName>Hull</placeName>
@@ -8997,7 +8994,8 @@
                                 <addrLine corresp="#RD"/>
                             </address>
                         </location>
-                    </place> <place xml:id="RDUL" type="address">
+                    </place>
+                    <place xml:id="RDUL" type="address">
                         <!-- CV -->
                         <location>
                             <geo>45.520650 -73.576002</geo>
@@ -9149,7 +9147,7 @@
                         <placeName>Le Zodiac</placeName>
                         <location notAfter="1979">
                             <address>
-                            <addrLine corresp="#RIMO"/>
+                                <addrLine corresp="#RIMO"/>
                             </address>
                         </location>
                     </place>
@@ -9322,7 +9320,7 @@
                         <location>
                             <geo>53.553756 -113.485713</geo>
                             <address>
-                            <addrLine corresp="#EDM"/>
+                                <addrLine corresp="#EDM"/>
                             </address>
                         </location>
                     </place>
@@ -9370,16 +9368,16 @@
                             </address>
                         </location>
                     </place>
-                        <place xml:id="IS9" type="address">
-                            <!-- CM n80.26 -->
-                            <placeName>9 Isabella Street</placeName>
-                            <location>
-                                <geo>43.667671, -79.384823</geo>
-                                <address>
-                                    <addrLine>9 Isabella Street</addrLine>
-                                    <addrLine corresp="#TOR"/>
-                                </address>
-                            </location>
+                    <place xml:id="IS9" type="address">
+                        <!-- CM n80.26 -->
+                        <placeName>9 Isabella Street</placeName>
+                        <location>
+                            <geo>43.667671, -79.384823</geo>
+                            <address>
+                                <addrLine>9 Isabella Street</addrLine>
+                                <addrLine corresp="#TOR"/>
+                            </address>
+                        </location>
                     </place>
                     <place xml:id="KAT" type="bar">
                         <!-- CV n78.400 https://calgaryqueerhistory.ca/2015/06/04/the-kings-arms-tavern/-->
@@ -9405,7 +9403,7 @@
                     </place>
                     <place xml:id="TAS" type="address">
                         <!-- CV -->
-                        <placeName></placeName>
+                        <placeName/>
                         <location>
                             <geo>52.126312 -106.663401</geo>
                             <address>
@@ -9427,7 +9425,8 @@
                     </place>
                     <place xml:id="TACF" type="residence">
                         <!-- CV n79.90-->
-                        <placeName notAfter="1979-03-13">Tri-Aid Charitable Foundation Group Home for Gay Youth</placeName>
+                        <placeName notAfter="1979-03-13">Tri-Aid Charitable Foundation Group Home
+                            for Gay Youth</placeName>
                         <location>
                             <geo>43.666640 -79.385940</geo>
                             <address>
@@ -9447,14 +9446,14 @@
                             </address>
                         </location>
                     </place>
-                            
+
                     <place xml:id="CCC" type="church">
                         <!-- CV http://contentdm.ucalgary.ca/cdm/ref/collection/emal/id/1721-->
                         <placeName from="1914">Calgary Christian Centre</placeName>
                         <location>
-                            <geo></geo>
+                            <geo/>
                             <address>
-                                <addrLine></addrLine>
+                                <addrLine/>
                                 <addrLine corresp="#CAL"/>
                             </address>
                         </location>
@@ -9463,9 +9462,9 @@
                         <!-- CV n79.372, not sure if it's really a bar, says it's a "social club"-->
                         <placeName from="1979-12">Emma's</placeName>
                         <location>
-                            <geo></geo>
+                            <geo/>
                             <address>
-                                <addrLine></addrLine>
+                                <addrLine/>
                                 <addrLine corresp="#TOR"/>
                             </address>
                         </location>
@@ -9475,9 +9474,9 @@
                         <!-- MR this is my first time adding a place, sorry for not providing enough info, I'll add them later-->
                         <placeName from="1914">Atlanta, GA</placeName>
                         <location>
-                            <geo></geo>
+                            <geo/>
                             <address>
-                                <addrLine></addrLine>
+                                <addrLine/>
                                 <addrLine corresp="#USA"/>
                             </address>
                         </location>
@@ -9487,25 +9486,34 @@
                         <!-- MR -->
                         <placeName from="1914">Langara College</placeName>
                         <location>
-                            <geo></geo>
+                            <geo/>
                             <address>
                                 <addrLine>100 W 49th Ave, Vancouver, BC V5Y 2Z6</addrLine>
                                 <addrLine corresp="#VAN"/>
                             </address>
                         </location>
                     </place>
-                    
+
                     <place xml:id="WFG" type="college">
                         <!-- MR https://en.wikipedia.org/wiki/Women_in_Focus-->
                         <placeName from="1914">Women in Focus Gallery</placeName>
                         <location>
-                            <geo></geo>
+                            <geo/>
                             <address>
-                                <addrLine></addrLine>
+                                <addrLine/>
                                 <addrLine corresp="#VAN"/>
                             </address>
                         </location>
-                    </place> 
+                    </place>
+
+                    <place xml:id="CAM" type="city">
+                        <!-- Added for 1981_Asher-Practice.xml -->
+                        <placeName>Cambridge</placeName>
+                        <country>England</country>
+                        <location>
+                            <geo>52.2053 0.1218</geo>
+                        </location>
+                    </place>
 
                 </listPlace>
                 <relation name="religion" active="#MCCO" passive="#PROTESTANTISM"/>
